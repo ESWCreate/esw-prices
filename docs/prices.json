@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-23T06:15:43.665Z",
- "checkedFrom": "20261223",
+ "generated": "2026-12-24T06:23:33.102Z",
+ "checkedFrom": "20261224",
  "requests": 2784,
  "failedRequests": 0,
  "tours": {
@@ -23,10 +23,10 @@
     "20270112"
    ],
    "departuresAtFrom": 105,
-   "departures": 448,
+   "departures": 449,
    "nextDeparture": "20270104",
    "to": 104,
-   "lastDeparture": "20280327"
+   "lastDeparture": "20280328"
   },
   "172": {
    "name": "Standing Stones & Castles Day Tour, Glasgow",
@@ -46,10 +46,10 @@
     "20270111"
    ],
    "departuresAtFrom": 106,
-   "departures": 389,
+   "departures": 390,
    "nextDeparture": "20261229",
    "to": 110,
-   "lastDeparture": "20280327"
+   "lastDeparture": "20280328"
   },
   "174": {
    "name": "Stirling Castle, Whisky & Loch Lomond Day Tour, Glasgow",
@@ -70,9 +70,9 @@
    ],
    "departuresAtFrom": 102,
    "departures": 445,
-   "nextDeparture": "20261228",
+   "nextDeparture": "20270104",
    "to": 100,
-   "lastDeparture": "20280327"
+   "lastDeparture": "20280328"
   },
   "175": {
    "name": "Stirling Castle, Kelpies & Whisky Day Tour, Edinburgh",
@@ -82,20 +82,20 @@
    "youthFrom": 82,
    "selectedDates": false,
    "cheapestDates": [
-    "20270104",
-    "20270105",
     "20270106",
-    "20270107",
     "20270108",
     "20270109",
     "20270110",
-    "20270111"
+    "20270111",
+    "20270112",
+    "20270113",
+    "20270114"
    ],
-   "departuresAtFrom": 106,
-   "departures": 449,
+   "departuresAtFrom": 102,
+   "departures": 446,
    "nextDeparture": "20270103",
    "to": 114,
-   "lastDeparture": "20280327"
+   "lastDeparture": "20280328"
   },
   "176": {
    "name": "Loch Ness Day Tour, Edinburgh",
@@ -105,20 +105,20 @@
    "youthFrom": 86,
    "selectedDates": false,
    "cheapestDates": [
-    "20270104",
-    "20270105",
     "20270106",
-    "20270107",
     "20270108",
     "20270109",
     "20270110",
-    "20270111"
+    "20270111",
+    "20270112",
+    "20270113",
+    "20270114"
    ],
-   "departuresAtFrom": 106,
-   "departures": 452,
+   "departuresAtFrom": 103,
+   "departures": 450,
    "nextDeparture": "20261228",
    "to": 120,
-   "lastDeparture": "20280327"
+   "lastDeparture": "20280328"
   },
   "198": {
    "name": "3-Day Isle of Skye, Edinburgh",
@@ -130,15 +130,15 @@
    "cheapestDates": [
     "20270111",
     "20270116",
-    "20270123",
     "20270125",
     "20270127",
     "20270130",
     "20270201",
-    "20270203"
+    "20270203",
+    "20270206"
    ],
-   "departuresAtFrom": 40,
-   "departures": 269,
+   "departuresAtFrom": 39,
+   "departures": 268,
    "nextDeparture": "20270111",
    "to": 420,
    "lastDeparture": "20271228"
@@ -153,15 +153,15 @@
    "cheapestDates": [
     "20270111",
     "20270116",
-    "20270123",
     "20270125",
     "20270127",
     "20270130",
     "20270201",
-    "20270203"
+    "20270203",
+    "20270206"
    ],
-   "departuresAtFrom": 40,
-   "departures": 269,
+   "departuresAtFrom": 39,
+   "departures": 268,
    "nextDeparture": "20270111",
    "to": 420,
    "lastDeparture": "20271228"
@@ -227,20 +227,20 @@
    "youthFrom": 78,
    "selectedDates": false,
    "cheapestDates": [
-    "20270105",
     "20270106",
-    "20270107",
     "20270108",
     "20270109",
     "20270112",
     "20270113",
-    "20270114"
+    "20270114",
+    "20270115",
+    "20270116"
    ],
-   "departuresAtFrom": 90,
-   "departures": 424,
-   "nextDeparture": "20270105",
+   "departuresAtFrom": 88,
+   "departures": 423,
+   "nextDeparture": "20270106",
    "to": 104,
-   "lastDeparture": "20280327"
+   "lastDeparture": "20280328"
   },
   "212": {
    "name": "Outlander Day Tour, Edinburgh",
@@ -331,9 +331,9 @@
    ],
    "departuresAtFrom": 106,
    "departures": 450,
-   "nextDeparture": "20270103",
+   "nextDeparture": "20270104",
    "to": 100,
-   "lastDeparture": "20280327"
+   "lastDeparture": "20280328"
   },
   "463": {
    "name": "7-Day Skye & Hebrides, Edinburgh",
